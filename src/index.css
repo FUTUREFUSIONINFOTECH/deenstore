@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+[data-theme="cobalt"] {
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --accent-text: #1e3a8a;
+  --stage-bg: #e2e8f0;
+  --header-tint: #0f172a;
+}
+
+[data-theme="emerald"] {
+  --accent: #047857;
+  --accent-hover: #065f46;
+  --accent-soft: #ecfdf5;
+  --accent-border: #a7f3d0;
+  --accent-text: #064e3b;
+  --stage-bg: #e2ece8;
+  --header-tint: #064e3b;
+}
+
+[data-theme="crimson"] {
+  --accent: #be123c;
+  --accent-hover: #9f1239;
+  --accent-soft: #fff1f2;
+  --accent-border: #fecdd3;
+  --accent-text: #881337;
+  --stage-bg: #ebe4e6;
+  --header-tint: #1f161b;
+}
+
+[data-theme="amber"] {
+  --accent: #b45309;
+  --accent-hover: #92400e;
+  --accent-soft: #fffbeb;
+  --accent-border: #fde68a;
+  --accent-text: #78350f;
+  --stage-bg: #ece8e0;
+  --header-tint: #1c1917;
+}
+
+[data-theme="teal"] {
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --accent-soft: #f0fdfa;
+  --accent-border: #99f6e4;
+  --accent-text: #134e4a;
+  --stage-bg: #e0eceb;
+  --header-tint: #0f2928;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.bg-brand {
+  background-color: var(--accent);
+}
+.hover\:bg-brand-hover:hover {
+  background-color: var(--accent-hover);
+}
+.bg-brand-soft {
+  background-color: var(--accent-soft);
+}
+.text-brand {
+  color: var(--accent);
+}
+.hover\:text-brand:hover {
+  color: var(--accent);
+}
+.text-brand-deep {
+  color: var(--accent-text);
+}
+.border-brand {
+  border-color: var(--accent);
+}
+.focus\:border-brand:focus {
+  border-color: var(--accent);
+}
+.border-brand-soft {
+  border-color: var(--accent-border);
+}
+.bg-stage {
+  background-color: var(--stage-bg);
+}
+.bg-header-tint {
+  background-color: var(--header-tint);
+}
+.accent-brand {
+  accent-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Deen Store",
+  "description": "End-to-end thermal printers, barcode labels, and paper rolls e-commerce storefront paired with a store inventory/dispatch console and OTP-verified service engineer portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
